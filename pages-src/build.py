@@ -195,6 +195,25 @@ SUBSCRIBE = f'''<section class="sub-band dark" aria-labelledby="signal-h">
 
 # Field Notes posts. A post with a slug has its own page at field-notes/<slug>.html; others are placeholders.
 POSTS = {
+    'from-pencil-to-page': {
+        'title': 'From Pencil to Page', 'iso': '2026-12-03', 'date': 'December 3, 2026',
+        'excerpt': 'It never starts on the screen. It starts with a sheet of paper that only asks one thing: what are you trying to say?',
+        'desc': 'How a magazine spread is born, one thumbnail at a time. A Field Note from Timothy Lee Spigelmeyer Jr on layout, the grid, and respecting the empty page.',
+        'image': 'img/field-notes/from-pencil-to-page.jpg', 'image_w': 1448, 'image_h': 1086, 'wide': True,
+        'caption': 'Thumbnails first, then the screen',
+        'share': '/img/field-notes/from-pencil-to-page-share.jpg',
+        'alt': 'Hand-drawn magazine layout thumbnails labeled kicker, headline and pull quote on a wooden table in golden light, beside a pencil, a steel ruler, a coffee cup and a laptop showing the spread',
+        'body': [
+            'It never starts on the screen. It starts with light falling across a wooden table, a cup of coffee going cold, and a sheet of paper that doesn’t care how talented I am. The paper only asks one thing: what are you trying to say?',
+            'Before I touch InDesign, I draw. Small, fast, imperfect thumbnails, numbered in the corner so I can’t pretend the first idea was the only idea. A pencil is slow enough to make me think and fast enough that I don’t fall in love with anything. Software rewards polish. Paper rewards ideas. I want the ideas first.',
+            'Look closely and you’ll see the labels: kicker, headline, deck, pull quote, credit, folio. They aren’t decoration. Each one is a promise to the reader. The kicker tells you where you are. The headline pulls you in. The deck tells you why to stay. The pull quote catches the person flipping past and gives them a reason to stop. When I can name the job of every box on the page, nothing is there by accident, and the reader feels it even if they can’t explain it.',
+            'The ruler on my table is a reminder too. Columns, margins and gutters can feel like rules that box you in, but I’ve come to see them the other way around. Structure is what makes freedom readable. When the grid holds steady, a photo that breaks it feels bold instead of messy. You earn the right to break the rules by knowing exactly where they are. I learned something like that in the Navy, and again in Lean and Six Sigma: a good system doesn’t kill creativity. It clears away the noise so the important thing can come through.',
+            'Right now I’m designing a four-page article in the style of <em>Travel + Leisure</em>. That means studying more than fonts and colors. It means asking how the magazine breathes: how much white space it allows, how it lets a single photograph carry a page, how its headlines invite instead of shout. Styling after a magazine isn’t copying. It’s translation: my ideas, spoken fluently in someone else’s visual language. Only when the thumbnails feel right do I move to the laptop, and the sketches stay beside the keyboard the whole time, a compass for when the software tempts me toward something shiny and empty.',
+            'Under the finished sketches sits another sheet, marked with a 6 and almost nothing else. Blank panels, waiting. I used to fear that kind of page. Now I trust it. Empty space isn’t failure. It’s room. Some of my best spreads came from staying with a blank panel a little longer instead of rushing to fill it.',
+            'That’s true off the page, too. When life gets crowded, I come back to the same practice: clear the table, pick up the pencil, and ask the simple question again.',
+            'So if you’re staring at your own blank page today, don’t wait to feel ready. Sharpen the pencil. Draw the first ugly box. Name its job. <em>The page will meet you halfway.</em>',
+        ],
+    },
     'the-view-from-the-top': {
         'title': 'The View From the Top', 'iso': '2026-11-16', 'date': 'November 16, 2026',
         'excerpt': 'What happens when you finally reach the top of the mountain you\u2019ve spent so long trying to climb?',
@@ -378,6 +397,7 @@ POSTS = {
 }
 SIGNOFF = '~ Timothy'   # standing rule: every Field Note ends with this sign-off
 NOTES = [  # (iso, display date, title, slug or None)
+    ('2026-12-03', 'December 3, 2026', 'From Pencil to Page', 'from-pencil-to-page'),
     ('2026-11-16', 'November 16, 2026', 'The View From the Top', 'the-view-from-the-top'),
     ('2026-11-12', 'November 12, 2026', 'The Costume of Conscience', 'the-costume-of-conscience'),
     ('2026-10-23', 'October 23, 2026', 'Home Was Never Behind the Door', 'home-was-never-behind-the-door'),
