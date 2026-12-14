@@ -872,6 +872,7 @@ EPISODES = [
     dict(num=3, title='Early Buddhism', youtube='xsF8AjsV3YE', runtime='4:51', status=None,
          cover=dict(base='img/inner-thread/ep3-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 3: Early Buddhism. What If the Self You Defend Is Not What You Think?', play='play-right')),
     dict(num=4, title='Ancient China', youtube='sgB7AMUwm-Q', runtime='10:10', status=None),
+    dict(num=5, title='Ancient Egypt', youtube='rXCROYQLSZY', runtime='7:38', status=None),
 ]
 
 def it_picture(c):
