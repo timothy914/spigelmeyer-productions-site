@@ -846,7 +846,7 @@ IT_STYLE = """<style>
 .it-video .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(15,30,45,.82);border:2px solid var(--gold)}
 .it-video .play::after{content:"";position:absolute;left:33px;top:24px;border-style:solid;border-width:18px 0 18px 28px;border-color:transparent transparent transparent var(--gold)}
 .it-video .play-low{top:76%}
-.it-video .play-side{left:37%;top:58%}.it-video .play-left{left:20%;top:50%}.it-video .play-edge{left:12%;top:38%}.it-video .play-right{left:75%;top:42%}
+.it-video .play-side{left:37%;top:58%}.it-video .play-left{left:20%;top:50%}.it-video .play.play-pos{left:var(--px);top:var(--py)}.it-video .play-edge{left:12%;top:38%}.it-video .play-right{left:75%;top:42%}
 .it-soon-label{position:absolute;left:3%;top:5%;padding:8px 14px;background:rgba(15,30,45,.82);border:1px solid var(--gold);color:var(--gold-l);font-family:'Montserrat';font-weight:600;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
 .it-video button:hover .play,.it-video button:focus-visible .play{background:var(--gold)}
 .it-video button:hover .play::after,.it-video button:focus-visible .play::after{border-left-color:#0F1E2D}
@@ -854,7 +854,7 @@ IT_STYLE = """<style>
 .it-quote{font-family:'Cormorant';font-style:italic;font-size:30px;line-height:1.4;text-align:center;max-width:760px;margin:0 auto;color:var(--midnight)}
 .it-quote footer{font-family:'Montserrat';font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:16px}
 .it-next{text-align:center}
-@media (max-width:720px){.it-ep h3{font-size:23px}.it-quote{font-size:23px}.it-video .play{width:64px;height:64px;margin:-32px 0 0 -32px}.it-video .play::after{left:25px;top:18px;border-width:14px 0 14px 21px}.it-video .play-side{left:35%;width:50px;height:50px;margin:-25px 0 0 -25px}.it-video .play-side::after{left:19px;top:13px;border-width:12px 0 12px 17px}.it-video .play-right,.it-video .play-left{width:50px;height:50px;margin:-25px 0 0 -25px}.it-video .play-right::after,.it-video .play-left::after{left:19px;top:13px;border-width:12px 0 12px 17px}.it-soon-label{font-size:9px;padding:5px 9px;letter-spacing:.24em}}
+@media (max-width:720px){.it-video .play.play-pos{left:min(calc(var(--px) + 3%),93%);width:36px;height:36px;margin:-18px 0 0 -18px}.it-video .play.play-pos::after{left:13px;top:9px;border-width:9px 0 9px 13px}.it-ep h3{font-size:23px}.it-quote{font-size:23px}.it-video .play{width:64px;height:64px;margin:-32px 0 0 -32px}.it-video .play::after{left:25px;top:18px;border-width:14px 0 14px 21px}.it-video .play-side{left:35%;width:50px;height:50px;margin:-25px 0 0 -25px}.it-video .play-side::after{left:19px;top:13px;border-width:12px 0 12px 17px}.it-video .play-right,.it-video .play-left{width:50px;height:50px;margin:-25px 0 0 -25px}.it-video .play-right::after,.it-video .play-left::after{left:19px;top:13px;border-width:12px 0 12px 17px}.it-soon-label{font-size:9px;padding:5px 9px;letter-spacing:.24em}}
 </style>
 <script>
 document.addEventListener('click',function(e){var b=e.target.closest('.it-video button');if(!b)return;var f=document.createElement('iframe');
@@ -866,15 +866,15 @@ SEASON = 1
 SEASON_TOTAL = 8
 EPISODES = [
     dict(num=1, title='The Oracle Wasn&rsquo;t the Answer. You Were.', youtube='_fBXroaDga0', runtime='3:55', status=None,
-         cover=dict(base='img/inner-thread/ep1-cover-v2', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 1: The Oracle Wasn&rsquo;t the Answer. You Were.', play='play-side')),
+         cover=dict(base='img/inner-thread/ep1-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 1: Ancient Greece. Know Thyself: Before You Know the World, You Must Know Yourself.', play='play-right play-pos', pos=(80, 46))),
     dict(num=2, title='The Upanishads', youtube='j7n43mCGFv4', runtime='4:46', status=None,
-         cover=dict(base='img/inner-thread/ep2-cover-v2', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 2: The Upanishads', play='play-side')),
+         cover=dict(base='img/inner-thread/ep2-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 2: Ancient India. Thou Art That: The Self You Seek Is the Self That Is Seeking You.', play='play-right play-pos', pos=(82, 46))),
     dict(num=3, title='Early Buddhism', youtube='xsF8AjsV3YE', runtime='4:51', status=None,
-         cover=dict(base='img/inner-thread/ep3-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 3: Early Buddhism. What If the Self You Defend Is Not What You Think?', play='play-right')),
+         cover=dict(base='img/inner-thread/ep3-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 3: Buddhism. Letting Go: You Cannot Find Yourself While Clinging to Who You Think You Are.', play='play-right play-pos', pos=(76, 46))),
     dict(num=4, title='Ancient China', youtube='sgB7AMUwm-Q', runtime='10:10', status=None,
-         cover=dict(base='img/inner-thread/ep4-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 4: Ancient China, Confucius. Becoming Yourself Through Others.', play='play-left')),
+         cover=dict(base='img/inner-thread/ep4-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 4: Ancient China. Becoming Yourself: You Cannot Know Yourself Without Knowing How You Treat Others.', play='play-right play-pos', pos=(90, 46))),
     dict(num=5, title='Ancient Egypt', youtube='rXCROYQLSZY', runtime='7:38', status=None,
-         cover=dict(base='img/inner-thread/ep5-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 5: Egypt. Weighing a Life: You Cannot Enter Eternity Hiding From Your Own Heart.', play='play-left play-edge')),
+         cover=dict(base='img/inner-thread/ep5-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 5: Egypt. Weighing a Life: You Cannot Enter Eternity Hiding From Your Own Heart.', play='play-right play-pos', pos=(90, 60))),
 ]
 
 def it_picture(c):
@@ -893,15 +893,17 @@ def it_episode(e):
     if c:
         poster = it_picture(c)
         play_cls = 'play ' + c.get('play', 'play-low')
+        play_style = f' style="--px:{c["pos"][0]}%;--py:{c["pos"][1]}%"' if c.get('pos') else ''
     else:
         poster = f'<img src="https://i.ytimg.com/vi/{y}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy">'
         play_cls = 'play'
+        play_style = ''
     meta = f'<p class="it-meta">Runtime {e["runtime"]}</p>' if e.get('runtime') else ''
     return f'''<article class="it-ep" aria-labelledby="ep{e["num"]}-h">
       {h}
       {meta}
       <div class="it-video">
-        <button type="button" data-id="{y}" data-title="{t}" aria-label="Play {t}">{poster}<span class="{play_cls}" aria-hidden="true"></span></button>
+        <button type="button" data-id="{y}" data-title="{t}" aria-label="Play {t}">{poster}<span class="{play_cls}"{play_style} aria-hidden="true"></span></button>
         <noscript><iframe src="https://www.youtube-nocookie.com/embed/{y}" title="{t}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></noscript>
       </div>
       <p class="it-watch"><a class="btn btn-line" href="https://youtu.be/{y}" {EXT}>Watch on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
