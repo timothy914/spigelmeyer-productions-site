@@ -874,7 +874,7 @@ EPISODES = [
     dict(num=4, title='Ancient China', youtube='sgB7AMUwm-Q', runtime='10:10', status=None,
          cover=dict(base='img/inner-thread/ep4-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 4: Ancient China. Becoming Yourself: You Cannot Know Yourself Without Knowing How You Treat Others.', play='play-right play-pos', pos=(90, 46))),
     dict(num=5, title='Ancient Egypt', youtube='rXCROYQLSZY', runtime='7:38', status=None,
-         cover=dict(base='img/inner-thread/ep5-cover', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 5: Egypt. Weighing a Life: You Cannot Enter Eternity Hiding From Your Own Heart.', play='play-right play-pos', pos=(90, 60))),
+         cover=dict(base='img/inner-thread/ep5-cover-v3', widths=(960, 1920), h=1080, alt='The Inner Thread, Episode 5: Egypt. Weighing a Life: You Cannot Enter Eternity Hiding From Your Own Heart.', play='play-right play-pos', pos=(82, 46))),
 ]
 
 def it_picture(c):
